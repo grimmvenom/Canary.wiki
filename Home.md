@@ -13,3 +13,15 @@ It's original intention was to save time testing content on websites for non-tec
 * Component test execution
 
 The vision now for canary is to have it be the trigger for automated testing.
+
+**Future Features:**
+* Headless browsing or Selenium for Angular / js sites 
+* Sitemap
+* TCP packet tracking using tcpdump
+  All requests will be captured. Can be used for troubleshooting or request / packet replay
+* pa11y.org accessibility checking
+* W3C Compliance Checker
+* Locust integration to improve GET / POST Requests
+
+
+
